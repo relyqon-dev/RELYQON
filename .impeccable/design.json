@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-27T02:50:00.000Z",
+  "title": "Design System: RELYQON",
+  "extensions": {
+    "colorMeta": {
+      "brand-red": {
+        "role": "primary",
+        "displayName": "RELYQON Red",
+        "canonical": "#e52f2c",
+        "tonalRamp": ["#270707", "#4b0e0d", "#761413", "#aa211e", "#e52f2c", "#ee5d59", "#f58a84", "#fbd0cb"]
+      },
+      "focus-red": {
+        "role": "primary",
+        "displayName": "Signal Red",
+        "canonical": "#f33a36",
+        "tonalRamp": ["#2b0706", "#53100e", "#811715", "#b12622", "#f33a36", "#f86964", "#fc9690", "#fed3ce"]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Night Ink",
+        "canonical": "#0a0a0a",
+        "tonalRamp": ["#0a0a0a", "#151515", "#222222", "#333333", "#4a4a4a", "#6e6e6e", "#a5a5a5", "#f2f2f2"]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Graphite Surface",
+        "canonical": "#111111",
+        "tonalRamp": ["#111111", "#1a1a1a", "#282828", "#393939", "#505050", "#737373", "#ababab", "#f2f2f2"]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Warm Cream",
+        "canonical": "#f2eadc",
+        "tonalRamp": ["#1d1b18", "#39352e", "#575147", "#777164", "#aaa395", "#c9c2b5", "#dfd8cb", "#f2eadc"]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Stone Text",
+        "canonical": "#b6b0a7",
+        "tonalRamp": ["#1d1c1a", "#393733", "#57544f", "#77736d", "#b6b0a7", "#c9c4bc", "#ded9d1", "#f2eee8"]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Cream Hairline",
+        "canonical": "rgba(242, 234, 220, 0.18)",
+        "tonalRamp": ["rgba(242,234,220,0.03)", "rgba(242,234,220,0.06)", "rgba(242,234,220,0.09)", "rgba(242,234,220,0.12)", "rgba(242,234,220,0.18)", "rgba(242,234,220,0.30)", "rgba(242,234,220,0.48)", "rgba(242,234,220,0.78)"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Architectural Display",
+        "purpose": "The opening statement and primary first-viewport message."
+      },
+      "body": {
+        "displayName": "Working Sans",
+        "purpose": "Readable descriptions, supporting copy, and form content."
+      }
+    },
+    "shadows": [
+      {
+        "name": "dialog-depth",
+        "value": "0 24px 80px rgba(0, 0, 0, 0.6)",
+        "purpose": "Separate the active modal from the dimmed page."
+      }
+    ],
+    "motion": [
+      {
+        "name": "state-transition",
+        "value": "180ms ease",
+        "purpose": "Short hover and focus-state transitions on controls."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "Suppress authored transitions and scrolling motion when requested."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile",
+        "value": "520px"
+      },
+      {
+        "name": "tablet",
+        "value": "800px"
+      },
+      {
+        "name": "wide",
+        "value": "1500px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "A decisive call to action with a directional arrow.",
+      "html": "<button class=\"ds-button-primary\">Explore services <svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M2.5 8h10M8.5 3.5 13 8l-4.5 4.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/></svg></button>",
+      "css": ".ds-button-primary{display:inline-flex;min-height:52px;align-items:center;justify-content:center;gap:1.2rem;padding:0 1.3rem;border:1px solid transparent;border-radius:0;background:var(--red);color:#fff;font:700 .78rem Bahnschrift,'Segoe UI',sans-serif;letter-spacing:.055em;transition:background 180ms ease,transform 180ms ease}.ds-button-primary svg{width:15px;height:15px}.ds-button-primary:hover{background:var(--red-bright);transform:translateY(-2px)}.ds-button-primary:focus-visible{outline:2px solid var(--red-bright);outline-offset:4px}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "A quiet secondary action that stays visible over dark imagery.",
+      "html": "<a class=\"ds-button-outline\" href=\"#contact\">Start a conversation <svg viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M2.5 8h10M8.5 3.5 13 8l-4.5 4.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"/></svg></a>",
+      "css": ".ds-button-outline{display:inline-flex;min-height:52px;align-items:center;justify-content:center;gap:1.2rem;padding:0 1.3rem;border:1px solid rgba(242,234,220,.56);border-radius:0;background:transparent;color:var(--paper);font:700 .78rem Bahnschrift,'Segoe UI',sans-serif;letter-spacing:.055em;transition:background 180ms ease,border-color 180ms ease,transform 180ms ease}.ds-button-outline svg{width:15px;height:15px}.ds-button-outline:hover{border-color:var(--paper);background:rgba(10,10,10,.65);transform:translateY(-2px)}.ds-button-outline:focus-visible{outline:2px solid var(--red-bright);outline-offset:4px}"
+    },
+    {
+      "name": "Service Card",
+      "kind": "card",
+      "refersTo": "service-card",
+      "description": "A square-edged service index item with a small native line icon.",
+      "html": "<article class=\"ds-service-card\"><span class=\"ds-service-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 20 20\"><path d=\"m7.5 5-5 5 5 5M12.5 5l5 5-5 5M11 3.5 9 16.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.35\"/></svg></span><h3>Software development</h3><p>Purpose-built software for a product, service, or workflow.</p><button class=\"ds-service-open\" aria-label=\"Read service details\">→</button></article>",
+      "css": ".ds-service-card{position:relative;min-height:255px;padding:1.5rem;border-right:1px solid rgba(242,234,220,.15);border-bottom:1px solid rgba(242,234,220,.15);background:var(--surface);color:var(--paper);transition:background 200ms ease}.ds-service-card:hover{background:#1b1b1b}.ds-service-icon{display:grid;width:43px;height:43px;place-items:center;border:1px solid rgba(242,234,220,.26);color:var(--paper)}.ds-service-icon svg{width:20px;height:20px}.ds-service-card h3{margin:2.8rem 0 .35rem;font:600 1.5rem/1.15 Bahnschrift,'Segoe UI',sans-serif;letter-spacing:-.04em}.ds-service-card p{max-width:305px;margin:0;color:var(--muted);font:400 .89rem/1.7 Bahnschrift,'Segoe UI',sans-serif}.ds-service-open{position:absolute;right:1.5rem;bottom:1.55rem;border:0;background:transparent;color:var(--red);cursor:pointer}.ds-service-open:hover{transform:translateX(4px)}.ds-service-open:focus-visible{outline:2px solid var(--red-bright);outline-offset:4px}"
+    },
+    {
+      "name": "Form Field",
+      "kind": "input",
+      "refersTo": "contact-form",
+      "description": "A direct dark field with explicit label and red focus state.",
+      "html": "<label class=\"ds-field\"><span>Email address</span><input type=\"email\" placeholder=\"you@example.com\"/></label>",
+      "css": ".ds-field{display:flex;flex-direction:column;gap:.45rem;color:rgba(242,234,220,.8);font:600 .75rem Bahnschrift,'Segoe UI',sans-serif;letter-spacing:.045em}.ds-field input{min-height:49px;padding:.75rem .85rem;border:1px solid rgba(242,234,220,.25);border-radius:0;background:var(--surface);color:var(--paper);font:400 .9rem Bahnschrift,'Segoe UI',sans-serif}.ds-field input::placeholder{color:#a09a92;opacity:1}.ds-field input:focus{border-color:var(--red)}.ds-field input:focus-visible{outline:2px solid var(--red-bright);outline-offset:3px}"
+    },
+    {
+      "name": "Navigation Link",
+      "kind": "nav",
+      "refersTo": "desktop-nav",
+      "description": "A compact tracked link in the restrained header navigation.",
+      "html": "<a class=\"ds-nav-link\" href=\"#services\">Services</a>",
+      "css": ".ds-nav-link{color:rgba(242,234,220,.82);font:600 .78rem Bahnschrift,'Segoe UI',sans-serif;letter-spacing:.06em;text-decoration:none;transition:color 160ms ease}.ds-nav-link:hover{color:#fff}.ds-nav-link:focus-visible{outline:2px solid var(--red-bright);outline-offset:4px}"
+    },
+    {
+      "name": "Detail Dialog",
+      "kind": "custom",
+      "description": "A native modal for expanded service and About content.",
+      "html": "<dialog class=\"ds-detail-dialog\"><p class=\"ds-dialog-label\">Service area</p><h2>Software development</h2><p>Discuss what you want to address.</p><button class=\"ds-dialog-close\">Close</button></dialog>",
+      "css": ".ds-detail-dialog{width:min(calc(100% - 2rem),610px);padding:3rem;border:1px solid rgba(242,234,220,.25);border-radius:0;background:#111;color:var(--paper);box-shadow:0 24px 80px rgba(0,0,0,.6)}.ds-detail-dialog::backdrop{background:rgba(0,0,0,.76)}.ds-dialog-label{color:var(--red-bright);font:700 .7rem Bahnschrift,'Segoe UI',sans-serif;letter-spacing:.13em;text-transform:uppercase}.ds-detail-dialog h2{font:650 clamp(2.2rem,7vw,3.4rem)/1.04 Bahnschrift,'Segoe UI',sans-serif;letter-spacing:-.04em}.ds-dialog-close{min-height:42px;border:1px solid var(--line);border-radius:0;background:transparent;color:var(--paper)}.ds-dialog-close:focus-visible{outline:2px solid var(--red-bright);outline-offset:4px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Architectural Nightfall",
+    "overview": "The homepage carries the supplied dusk architecture into a restrained dark interface. Near-black fields, warm cream lettering, precise rules, and a single red signal let the building image and RELYQON mark do the identifying. The visual character is structural and direct rather than glossy or ornamental.\n\nThe page moves from a full-bleed architectural opening into editorial explanations, a service index, and a direct contact form. Density changes between image, open text, and framed service areas; sharp geometry and a quiet surface palette keep those changes in one system.",
+    "keyCharacteristics": [
+      "Dusk architecture as the principal photographic material.",
+      "Warm cream on near-black for readable hierarchy.",
+      "Brand red reserved for actions, mark details, and selective emphasis.",
+      "Square-edged controls, hairline rules, and generous section spacing."
+    ],
+    "rules": [
+      {
+        "name": "The Single Signal Rule",
+        "body": "Keep the red accent deliberate: use it to identify an action, the brand mark, or a short emphasis—not to paint whole sections.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Voice Rule",
+        "body": "Use the same sans-serif family across display, body, and labels; change scale, weight, and tracking rather than introducing a decorative second face.",
+        "section": "typography"
+      },
+      {
+        "name": "The Surface-First Rule",
+        "body": "Use color fields, photographic light, and borders to separate content; do not add ambient shadows to ordinary cards.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep the supplied dusk headquarters image as the primary photographic element.",
+      "Do preserve the transparent cream/red mark and its source geometry.",
+      "Do use the red accent for meaningful emphasis and interactive states.",
+      "Do keep keyboard focus visible on links, buttons, and fields.",
+      "Do reflow the service grid and form at the established responsive breakpoints."
+    ],
+    "donts": [
+      "Don't round controls or cards into pill or soft-card shapes.",
+      "Don't add ambient shadows to ordinary page surfaces.",
+      "Don't replace the architectural image with a generic gradient or stock-like texture.",
+      "Don't use the red accent as a large background field."
+    ]
+  }
+}
